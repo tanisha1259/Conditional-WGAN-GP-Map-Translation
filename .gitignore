@@ -1,0 +1,11 @@
+data/
+maps/
+
+__pycache__/
+*.pyc
+
+*.pt
+*.pth
+
+# Ignore unwanted outputs 
+# outputs/*
