@@ -33,11 +33,12 @@ https://www.kaggle.com/datasets/vikramtiwari/maps-dataset
 After downloading the dataset, organize it as:
 data/
 ├── train/
-│ ├── map images
-│ └── satellite images
+│ ├── map/
+│ └── satellite/
 ├── val/
-│ ├── map images
-│ └── satellite images
+│ ├── map/
+│ └── satellite/
+
 
 ## Training Details
 
