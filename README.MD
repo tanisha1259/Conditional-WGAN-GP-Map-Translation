@@ -28,17 +28,6 @@ Since the dataset is large, it is not included in this repository.
 You can download it from Kaggle:
 https://www.kaggle.com/datasets/vikramtiwari/maps-dataset
 
-### Expected Folder Structure
-
-After downloading the dataset, organize it as:
-data/
-├── train/
-│ ├── map/
-│ └── satellite/
-├── val/
-│ ├── map/
-│ └── satellite/
-
 
 ## Training Details
 
